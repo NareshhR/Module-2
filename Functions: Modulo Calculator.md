@@ -23,3 +23,4 @@ result(x, y)
 ## Output
 ![alt text](modulo_calc.png)
 ## Result
+Thus, the Python program to calculate the modulo of two numbers using a function was executed successfully and the output was verified.
