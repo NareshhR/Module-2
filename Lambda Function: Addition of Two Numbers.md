@@ -19,3 +19,4 @@ print(f(x, y))
 ## Output
 ![alt text](lambda_add.png)
 ## Result
+Thus, the Python program to add two numbers using a lambda function was executed successfully and the output was verified.
